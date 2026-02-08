@@ -7,25 +7,15 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		0369F3292F1B9B5300B4AA54 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
 		0369F32A2F1B9B5300B4AA54 /* port.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = port.css; sourceTree = "<group>"; };
 		0369F32F2F1B9B5300B4AA54 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		03DEAC0D2F390B7900666901 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		0369F3222F1B9B5300B4AA54 /* downloads */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = downloads;
-			sourceTree = "<group>";
-		};
-		0369F3282F1B9B5300B4AA54 /* images */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = images;
-			sourceTree = "<group>";
-		};
-		0369F32E2F1B9B5300B4AA54 /* projects */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = projects;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -35,10 +25,8 @@
 			isa = PBXGroup;
 			children = (
 				0369F32F2F1B9B5300B4AA54 /* README.md */,
-				0369F3292F1B9B5300B4AA54 /* index.html */,
+				03DEAC0D2F390B7900666901 /* index.html */,
 				0369F32A2F1B9B5300B4AA54 /* port.css */,
-				0369F32E2F1B9B5300B4AA54 /* projects */,
-				0369F3282F1B9B5300B4AA54 /* images */,
 				0369F3222F1B9B5300B4AA54 /* downloads */,
 			);
 			sourceTree = "<group>";

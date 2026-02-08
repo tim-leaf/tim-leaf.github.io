@@ -11,7 +11,7 @@
 ## Addresses
 
 - Codeberg page :<br>
-	https://codeberg.org/TimLeaf3
+	https://github.com/tim-leaf
 	
 - Portfolio page :<br>
-	https://timleaf3.codeberg.page
+	https://tim-leaf.github.io

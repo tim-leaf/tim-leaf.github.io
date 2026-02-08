@@ -10,11 +10,8 @@
 
 ## Addresses
 
-- GitHub page :<br>
-	https://github.com/TimLeaf3
+- Codeberg page :<br>
+	https://codeberg.org/TimLeaf3
 	
 - Portfolio page :<br>
-	https://timleaf3.github.io
-
-- Banking Simulation :<br>
-	https://github.com/TimLeaf3/SQL-Banking-Simulation
+	https://timleaf3.codeberg.page

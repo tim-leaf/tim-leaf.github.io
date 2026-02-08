@@ -1,0 +1,102 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		0369F3292F1B9B5300B4AA54 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
+		0369F32A2F1B9B5300B4AA54 /* port.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = port.css; sourceTree = "<group>"; };
+		0369F32F2F1B9B5300B4AA54 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0369F3222F1B9B5300B4AA54 /* downloads */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = downloads;
+			sourceTree = "<group>";
+		};
+		0369F3282F1B9B5300B4AA54 /* images */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = images;
+			sourceTree = "<group>";
+		};
+		0369F32E2F1B9B5300B4AA54 /* projects */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = projects;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXGroup section */
+		0369F31A2F1B9B2100B4AA54 = {
+			isa = PBXGroup;
+			children = (
+				0369F32F2F1B9B5300B4AA54 /* README.md */,
+				0369F3292F1B9B5300B4AA54 /* index.html */,
+				0369F32A2F1B9B5300B4AA54 /* port.css */,
+				0369F32E2F1B9B5300B4AA54 /* projects */,
+				0369F3282F1B9B5300B4AA54 /* images */,
+				0369F3222F1B9B5300B4AA54 /* downloads */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXProject section */
+		0369F31B2F1B9B2100B4AA54 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = 0369F31E2F1B9B2100B4AA54 /* Build configuration list for PBXProject "timleaf3.codeberg.page" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0369F31A2F1B9B2100B4AA54;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		0369F31F2F1B9B2100B4AA54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 56H72WXFTD;
+			};
+			name = Debug;
+		};
+		0369F3202F1B9B2100B4AA54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 56H72WXFTD;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0369F31E2F1B9B2100B4AA54 /* Build configuration list for PBXProject "timleaf3.codeberg.page" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0369F31F2F1B9B2100B4AA54 /* Debug */,
+				0369F3202F1B9B2100B4AA54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0369F31B2F1B9B2100B4AA54 /* Project object */;
+}

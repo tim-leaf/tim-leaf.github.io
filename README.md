@@ -1,7 +1,8 @@
 # PORTFOLIO
 
-## Images
+## Rules
 
+- Images
 | Dimension | Value | 
 | --------- | ----- | 
 | x         | 600   | 
@@ -10,8 +11,8 @@
 
 ## Addresses
 
-- Codeberg page :<br>
+- GitHub :<br>
 	https://github.com/tim-leaf
 	
-- Portfolio page :<br>
+- Portfolio :<br>
 	https://tim-leaf.github.io

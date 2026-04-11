@@ -3,6 +3,7 @@
 ## Rules
 
 - Images
+
 | Dimension | Value | 
 | --------- | ----- | 
 | x         | 600   | 

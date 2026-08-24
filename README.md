@@ -4,10 +4,10 @@
 
 - Images
 
-| Dimension | Value | 
-| --------- | ----- | 
-| x         | 600   | 
-| y         | 400   | 
+| Dimension | Value   | 
+| --------- | ------- | 
+| x         | 600px   | 
+| y         | 300px   | 
 
 
 ## Addresses

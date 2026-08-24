@@ -15,10 +15,15 @@ header {
 	text-align: center;
 }
 
-h2 {
-	padding: 35px 0px 0px 0px;
-	color: white;
-}
+/*h2 {*/
+/*	padding: 20px 0px 0px 0px;*/
+/*	color: white;*/
+/*}*/
+/**/
+/*h3 {*/
+/*	padding: 40px 0px 0px 0px;*/
+/*	color: white;*/
+/*}*/
 
 code {
 	font-family: monospace, Menlo, sans-serif;
@@ -37,12 +42,6 @@ a, a:visited, a:active {
 
 a:hover {
 	color: #DE9DFF;
-}
-
-img {
-	border-radius: 16px;
-	width: 600px;
-	height: 400px;
 }
 
 figure {
@@ -79,4 +78,45 @@ figcaption {
 
 .link-block:hover {
 	background-color: #2c2c2c;
+}
+
+
+
+#about_me{
+	padding: 20px 0px 0px 0px;
+	color: white;
+}
+
+#contact{
+	padding: 20px 0px 0px 0px;
+	color: white;
+}
+
+#project{
+	padding: 20px 0px 0px 0px;
+	color: white;
+}
+
+#project_screen{
+	width: 600px;
+	height: 300px;
+
+	border: 3px solid white;
+	border-radius:10%;
+}
+
+
+#profile {
+	display: flex;
+	align-items: bottom;
+	gap: 25px;
+
+	padding: 20px 0px 0px 0px;
+}
+
+
+#profile_picture {
+	width: 75px;
+	height: 75px;
+	border-radius: 50%;
 }

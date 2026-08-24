@@ -40,7 +40,7 @@
 				BuildIndependentTargetsInParallel = 1;
 				LastUpgradeCheck = 2620;
 			};
-			buildConfigurationList = 0369F31E2F1B9B2100B4AA54 /* Build configuration list for PBXProject "timleaf3.codeberg.page" */;
+			buildConfigurationList = 0369F31E2F1B9B2100B4AA54 /* Build configuration list for PBXProject "tim_leaf.github.io" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -75,7 +75,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		0369F31E2F1B9B2100B4AA54 /* Build configuration list for PBXProject "timleaf3.codeberg.page" */ = {
+		0369F31E2F1B9B2100B4AA54 /* Build configuration list for PBXProject "tim_leaf.github.io" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0369F31F2F1B9B2100B4AA54 /* Debug */,

@@ -16,11 +16,11 @@ header {
 }
 
 h2 {
-	color: rgb(181 128 248);
+	color: rgb(241 188 250);
 }
 
 code {
-	font-family: monospace, Menlo, sans-serif;
+	font-family: monospace;
 	color: white;
 }
 
@@ -32,6 +32,7 @@ body {
 a, a:visited, a:active {
 	color: #BE7DFF;
 	text-decoration: none;
+	text-decoration-line: underline;
 }
 
 a:hover {
@@ -96,7 +97,11 @@ figcaption {
 	width: 75px;
 	height: 75px;
 	border-radius: 50%;
+
+	border: solid 1.25px white;
 }
+
+
 
 /* ----------- PROJECTS ----------- */
 

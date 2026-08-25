@@ -12,8 +12,6 @@
 
 ## Addresses
 
-- GitHub :<br>
-	https://github.com/tim-leaf
-	
-- Portfolio :<br>
-	https://tim-leaf.github.io
+- GitHub : https://github.com/tim-leaf
+
+- Portfolio : https://tim-leaf.github.io

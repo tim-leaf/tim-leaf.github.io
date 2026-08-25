@@ -15,15 +15,9 @@ header {
 	text-align: center;
 }
 
-/*h2 {*/
-/*	padding: 20px 0px 0px 0px;*/
-/*	color: white;*/
-/*}*/
-/**/
-/*h3 {*/
-/*	padding: 40px 0px 0px 0px;*/
-/*	color: white;*/
-/*}*/
+h2 {
+	color: rgb(181 128 248);
+}
 
 code {
 	font-family: monospace, Menlo, sans-serif;
@@ -87,24 +81,8 @@ figcaption {
 	color: white;
 }
 
-#contact{
-	padding: 20px 0px 0px 0px;
-	color: white;
-}
 
-#project{
-	padding: 20px 0px 0px 0px;
-	color: white;
-}
-
-#project_screen{
-	width: 600px;
-	height: 300px;
-
-	border: 3px solid white;
-	border-radius:10%;
-}
-
+/* ----------- PROFILE ----------- */
 
 #profile {
 	display: flex;
@@ -114,9 +92,32 @@ figcaption {
 	padding: 20px 0px 0px 0px;
 }
 
-
 #profile_picture {
 	width: 75px;
 	height: 75px;
 	border-radius: 50%;
+}
+
+/* ----------- PROJECTS ----------- */
+
+#libraries, #apps { /* project section */
+	padding: 20px 0px 0px 0px;
+	color: white;
+}
+
+#project_screen{ /* screenshot image */
+	width: 600px;
+	height: 300px;
+
+	border: 3px solid white;
+	border-radius:10%;
+}
+
+
+
+/* ----------- CONTACTS ----------- */
+
+#contact{
+	padding: 40px 0px 0px 0px;
+	color: white;
 }
